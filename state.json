@@ -25,7 +25,7 @@
    "version": null
   },
   "MJSCalc-macOS-arm64.dmg": {
-   "count": 2,
+   "count": 3,
    "id": 802862725,
    "uploaded": "2026-11-28T02:14:22Z",
    "version": null
@@ -169,13 +169,13 @@
    "version": null
   },
   "update-macos-arm64.json": {
-   "count": 3,
+   "count": 5,
    "id": 802862943,
    "uploaded": "2026-11-28T02:14:24Z",
    "version": "3.19.3"
   },
   "update-macos-x86_64.json": {
-   "count": 2,
+   "count": 3,
    "id": 802871689,
    "uploaded": "2026-11-28T02:17:58Z",
    "version": "3.19.3"
@@ -310,6 +310,11 @@
    "date": "2026-12-02",
    "downloads": 105,
    "update_checks": 49
+  },
+  {
+   "date": "2026-12-03",
+   "downloads": 106,
+   "update_checks": 52
   }
  ],
  "retired": {
@@ -460,5 +465,5 @@
   }
  },
  "since": "2026-11-22",
- "updated": "2026-12-02T17:33:12+00:00"
+ "updated": "2026-12-03T19:38:14+00:00"
 }
