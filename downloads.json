@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-13T02:59:47+00:00",
+ "updated": "2026-12-13T17:57:59+00:00",
  "since": "2026-11-22",
- "downloads": 106,
+ "downloads": 118,
  "by_platform": {
-  "Linux": 54,
-  "Windows": 36,
-  "macOS": 16
+  "Linux": 60,
+  "Windows": 40,
+  "macOS": 18
  },
  "by_version": {
   "3.19.2": 14,
   "3.19.1": 24,
   "3.19.0": 36,
   "3.18.5": 12,
-  "unknown": 20
+  "unknown": 32
  },
  "by_file": {
-  "MJSCalc-linux-aarch64.tar.gz": 8,
-  "MJSCalc-linux-x86_64.tar.gz": 8,
-  "MJSCalc-macOS-arm64.dmg": 8,
-  "MJSCalc-macOS-x86_64.dmg": 6,
-  "MJSCalc-Setup-arm64.exe": 6,
-  "MJSCalc-Setup-x64.exe": 8,
-  "MJSCalc-windows-arm64-portable.zip": 7,
-  "MJSCalc-windows-x64-portable.zip": 9,
-  "mjscalc.el10.aarch64.rpm": 8,
-  "mjscalc.el10.x86_64.rpm": 8,
-  "mjscalc.ubuntu.amd64.deb": 8,
-  "mjscalc.ubuntu.arm64.deb": 8,
+  "MJSCalc-linux-aarch64.tar.gz": 9,
+  "MJSCalc-linux-x86_64.tar.gz": 9,
+  "MJSCalc-macOS-arm64.dmg": 9,
+  "MJSCalc-macOS-x86_64.dmg": 7,
+  "MJSCalc-Setup-arm64.exe": 7,
+  "MJSCalc-Setup-x64.exe": 9,
+  "MJSCalc-windows-arm64-portable.zip": 8,
+  "MJSCalc-windows-x64-portable.zip": 10,
+  "mjscalc.el10.aarch64.rpm": 9,
+  "mjscalc.el10.x86_64.rpm": 9,
+  "mjscalc.ubuntu.amd64.deb": 9,
+  "mjscalc.ubuntu.arm64.deb": 9,
   "OmniCalc-linux-aarch64.tar.gz": 1,
   "OmniCalc-linux-x86_64.tar.gz": 1,
   "OmniCalc-macOS-arm64.dmg": 1,
@@ -40,16 +40,16 @@
   "omnicalc.ubuntu.amd64.deb": 1,
   "omnicalc.ubuntu.arm64.deb": 1
  },
- "update_checks": 52,
+ "update_checks": 60,
  "update_checks_by_file": {
-  "update-linux-aarch64-deb.json": 5,
-  "update-linux-aarch64.json": 5,
-  "update-linux-x86_64-deb.json": 5,
-  "update-linux-x86_64.json": 6,
-  "update-macos-arm64.json": 12,
-  "update-macos-x86_64.json": 7,
-  "update-windows-arm64.json": 5,
-  "update-windows-x64.json": 7
+  "update-linux-aarch64-deb.json": 6,
+  "update-linux-aarch64.json": 6,
+  "update-linux-x86_64-deb.json": 6,
+  "update-linux-x86_64.json": 7,
+  "update-macos-arm64.json": 13,
+  "update-macos-x86_64.json": 8,
+  "update-windows-arm64.json": 6,
+  "update-windows-x64.json": 8
  },
  "note": "downloads = installers and packages downloaded from the downloads page (not installs from the dnf/apt repositories); update_checks = times an installed copy checked for updates",
  "history": [
@@ -160,8 +160,8 @@
   },
   {
    "date": "2026-12-13",
-   "downloads": 106,
-   "update_checks": 52
+   "downloads": 118,
+   "update_checks": 60
   }
  ]
 }
