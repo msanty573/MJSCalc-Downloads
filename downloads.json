@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T17:57:59+00:00",
+ "updated": "2026-12-14T08:00:22+00:00",
  "since": "2026-11-22",
- "downloads": 118,
+ "downloads": 119,
  "by_platform": {
   "Linux": 60,
-  "Windows": 40,
+  "Windows": 41,
   "macOS": 18
  },
  "by_version": {
@@ -12,7 +12,7 @@
   "3.19.1": 24,
   "3.19.0": 36,
   "3.18.5": 12,
-  "unknown": 32
+  "unknown": 33
  },
  "by_file": {
   "MJSCalc-linux-aarch64.tar.gz": 9,
@@ -20,7 +20,7 @@
   "MJSCalc-macOS-arm64.dmg": 9,
   "MJSCalc-macOS-x86_64.dmg": 7,
   "MJSCalc-Setup-arm64.exe": 7,
-  "MJSCalc-Setup-x64.exe": 9,
+  "MJSCalc-Setup-x64.exe": 10,
   "MJSCalc-windows-arm64-portable.zip": 8,
   "MJSCalc-windows-x64-portable.zip": 10,
   "mjscalc.el10.aarch64.rpm": 9,
@@ -161,6 +161,11 @@
   {
    "date": "2026-12-13",
    "downloads": 118,
+   "update_checks": 60
+  },
+  {
+   "date": "2026-12-14",
+   "downloads": 119,
    "update_checks": 60
   }
  ]
