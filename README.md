@@ -31,11 +31,11 @@ space.
 ## First launch
 
 The Mac download is signed by its maker and checked (notarized) by Apple, so it opens normally. The Windows
-installer isn't signed with a paid Microsoft certificate yet, so Windows shows a warning the first time:
+program and installer are signed by their publisher, Michael Santy:
 
 - **Mac:** open the .dmg and drag MJSCalc to Applications. It opens normally.
-- **Windows:** if SmartScreen says "Windows protected your PC", click **More info →
-  Run anyway**.
+- **Windows:** run the installer. If SmartScreen still says "Windows protected your PC" for a new release, click
+  **More info**, check that the publisher is **Michael Santy**, then click **Run anyway**.
 - **Linux:** install the .deb (`sudo apt install ./mjscalc.ubuntu.*.deb`) or the RPM (`sudo dnf install ./mjscalc.el10.*.rpm`), or extract
   the tar.gz and run `./install.sh`. To get RPM updates through dnf, add the repository once:
 
