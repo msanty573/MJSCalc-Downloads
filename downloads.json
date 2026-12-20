@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T01:04:36+00:00",
+ "updated": "2026-12-20T13:30:27+00:00",
  "since": "2026-11-22",
- "downloads": 119,
+ "downloads": 120,
  "by_platform": {
   "Linux": 60,
-  "Windows": 41,
+  "Windows": 42,
   "macOS": 18
  },
  "by_version": {
@@ -12,7 +12,7 @@
   "3.19.1": 24,
   "3.19.0": 36,
   "3.18.5": 12,
-  "unknown": 33
+  "unknown": 34
  },
  "by_file": {
   "MJSCalc-linux-aarch64.tar.gz": 9,
@@ -20,7 +20,7 @@
   "MJSCalc-macOS-arm64.dmg": 9,
   "MJSCalc-macOS-x86_64.dmg": 7,
   "MJSCalc-Setup-arm64.exe": 7,
-  "MJSCalc-Setup-x64.exe": 10,
+  "MJSCalc-Setup-x64.exe": 11,
   "MJSCalc-windows-arm64-portable.zip": 8,
   "MJSCalc-windows-x64-portable.zip": 10,
   "mjscalc.el10.aarch64.rpm": 9,
@@ -40,16 +40,16 @@
   "omnicalc.ubuntu.amd64.deb": 1,
   "omnicalc.ubuntu.arm64.deb": 1
  },
- "update_checks": 60,
+ "update_checks": 62,
  "update_checks_by_file": {
   "update-linux-aarch64-deb.json": 6,
   "update-linux-aarch64.json": 6,
   "update-linux-x86_64-deb.json": 6,
   "update-linux-x86_64.json": 7,
-  "update-macos-arm64.json": 13,
+  "update-macos-arm64.json": 14,
   "update-macos-x86_64.json": 8,
   "update-windows-arm64.json": 6,
-  "update-windows-x64.json": 8
+  "update-windows-x64.json": 9
  },
  "note": "downloads = installers and packages downloaded from the downloads page (not installs from the dnf/apt repositories); update_checks = times an installed copy checked for updates",
  "history": [
@@ -195,8 +195,8 @@
   },
   {
    "date": "2026-12-20",
-   "downloads": 119,
-   "update_checks": 60
+   "downloads": 120,
+   "update_checks": 62
   }
  ]
 }
