@@ -1,0 +1,40 @@
+Package: mjscalc
+Version: 3.19.4-1
+Architecture: arm64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 224099
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Filename: ./mjscalc-3.19.4-1.ubuntu.arm64.deb
+Size: 70250212
+MD5sum: d28bf0dc91d6f5ce9a76eb3f96838267
+SHA1: 694b9890269972a7bf7d764460b118c278adf499
+SHA256: f19980089a5b0486a3579c3b254d6c29a0a59d9e57f4268304bf7ae485e027f6
+Section: math
+Priority: optional
+Homepage: https://mjsapps.net/mjscalc/
+Description: Scientific, engineering, financial and networking calculator
+ MJSCalc is a friendly desktop calculator: scientific calculator and
+ graphing, math tools, loans and home costs, finance, a retirement planner,
+ a budget, physics, chemistry, engineering, programmer and networking
+ tools, health, dates, unit conversion and statistics.
+
+Package: mjscalc
+Version: 3.19.4-1
+Architecture: amd64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 218729
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Filename: ./mjscalc-3.19.4-1.ubuntu.amd64.deb
+Size: 73883860
+MD5sum: 359e42d914d4a27bad8c92691c54f31c
+SHA1: af04ae1e0e7395440bd6dcf1ec1f97403a0ca0bd
+SHA256: 77570fb4e1e12597bf447b3196e5ce969ae30f9ccb48cbd8b0813bb0c0687d7c
+Section: math
+Priority: optional
+Homepage: https://mjsapps.net/mjscalc/
+Description: Scientific, engineering, financial and networking calculator
+ MJSCalc is a friendly desktop calculator: scientific calculator and
+ graphing, math tools, loans and home costs, finance, a retirement planner,
+ a budget, physics, chemistry, engineering, programmer and networking
+ tools, health, dates, unit conversion and statistics.
+

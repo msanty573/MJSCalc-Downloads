@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: MJSCalc
+Label: MJSCalc
+Date: Sun, 20 Dec 2026 19:52:58 UTC
+Architectures: amd64 arm64
+Description: MJSCalc apt repository
+MD5Sum:
+ 2fe481b52bbc9ff4fcc83c354e8a7e66 1886 Packages
+ 312c11a405bad41e3d0fb5ea7b41d094 741 Packages.gz
+SHA256:
+ b375a5348062bae06107d74cf4781fff21c5006612192e5509b06cf0fa98c533 1886 Packages
+ 778d339fc913d80a4ec2c45200d754822506aaad4b4592611b11a2a7a6bdca58 741 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEzlbfRHdQ/yvFytwwL9CJYVdX0xkFAmsoMhoACgkQL9CJYVdX
+0xloRQ/+PZ8uuI+REJfcKU4mCiwoihMl6NdvnrPOZkyTp1XAFQ/BL6Y5a8jjLrm9
+Vth495fZ8d96CzLwGQe/t9QiKlFGVt8/GaBSelaWL2b/n1PWrUdqdw6zrqt2BOI8
+RWex0ggZpMm3nMTmgllSlXzQYQVEJ6Qy4Yy1VRi5zza4JJkPE3dSGiWqp5UsSt/6
+hmp1jrYdGU+bT/L0A0XZ2fNw/BFtxsazz5a1JudA0c/H+LVADu9CuCIOxbQ31a21
+EgugwT6XlgGBtb4arIshT8P+i8R+PioAPFZE0neVct1WxbgaMsLOnlsmODnn8G4e
+hTdTEh9mbSiqVOngqbNai+RvJvnqYG9/QJ/ARL//Y1Fq5S9VSwlFTD9XrlN27fDN
+z5XNm58/p33++RXbTw6V+61LeNgIaKaWcnX7EnGyf4hi6Qnz/i85+ycOHIk9UF+q
+lRQPW9PgTppnARtdo4djjzFmhQJC4D4FClTIj+t8SltdqCKtCOvmIL1rNVTR3PZn
+OQ83CYSuBylnV4HYcOvYzgshkLQHvxefzhguLpx7hT+shsSqR19w/HBRLL264oM3
+ChAo2Lcosc4WgZORJbJnIrvyOy7ZnvijMvx8ZbMIDLJL9N+7opkUgPJbOvVeKdLr
+JUgvVdEcT9TfLJ42/I6zC0ncGYvS2wjXpEvvao3XuCIxSIYjffU=
+=dfFk
+-----END PGP SIGNATURE-----
