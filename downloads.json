@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-30T01:54:42+00:00",
+ "updated": "2026-12-31T06:43:36+00:00",
  "since": "2026-11-22",
- "downloads": 120,
+ "downloads": 135,
  "by_platform": {
-  "Linux": 60,
-  "Windows": 42,
-  "macOS": 18
+  "Linux": 66,
+  "Windows": 49,
+  "macOS": 20
  },
  "by_version": {
+  "3.19.4": 15,
   "3.19.3": 6,
   "3.19.2": 14,
   "3.19.1": 24,
@@ -16,18 +17,18 @@
   "unknown": 28
  },
  "by_file": {
-  "MJSCalc-linux-aarch64.tar.gz": 9,
-  "MJSCalc-linux-x86_64.tar.gz": 9,
-  "MJSCalc-macOS-arm64.dmg": 9,
-  "MJSCalc-macOS-x86_64.dmg": 7,
-  "MJSCalc-Setup-arm64.exe": 7,
-  "MJSCalc-Setup-x64.exe": 11,
-  "MJSCalc-windows-arm64-portable.zip": 8,
-  "MJSCalc-windows-x64-portable.zip": 10,
-  "mjscalc.el10.aarch64.rpm": 9,
-  "mjscalc.el10.x86_64.rpm": 9,
-  "mjscalc.ubuntu.amd64.deb": 9,
-  "mjscalc.ubuntu.arm64.deb": 9,
+  "MJSCalc-linux-aarch64.tar.gz": 10,
+  "MJSCalc-linux-x86_64.tar.gz": 10,
+  "MJSCalc-macOS-arm64.dmg": 10,
+  "MJSCalc-macOS-x86_64.dmg": 8,
+  "MJSCalc-Setup-arm64.exe": 9,
+  "MJSCalc-Setup-x64.exe": 13,
+  "MJSCalc-windows-arm64-portable.zip": 9,
+  "MJSCalc-windows-x64-portable.zip": 12,
+  "mjscalc.el10.aarch64.rpm": 10,
+  "mjscalc.el10.x86_64.rpm": 10,
+  "mjscalc.ubuntu.amd64.deb": 10,
+  "mjscalc.ubuntu.arm64.deb": 10,
   "OmniCalc-linux-aarch64.tar.gz": 1,
   "OmniCalc-linux-x86_64.tar.gz": 1,
   "OmniCalc-macOS-arm64.dmg": 1,
@@ -41,16 +42,16 @@
   "omnicalc.ubuntu.amd64.deb": 1,
   "omnicalc.ubuntu.arm64.deb": 1
  },
- "update_checks": 70,
+ "update_checks": 80,
  "update_checks_by_file": {
-  "update-linux-aarch64-deb.json": 7,
-  "update-linux-aarch64.json": 7,
-  "update-linux-x86_64-deb.json": 7,
-  "update-linux-x86_64.json": 8,
-  "update-macos-arm64.json": 15,
-  "update-macos-x86_64.json": 9,
-  "update-windows-arm64.json": 7,
-  "update-windows-x64.json": 10
+  "update-linux-aarch64-deb.json": 8,
+  "update-linux-aarch64.json": 8,
+  "update-linux-x86_64-deb.json": 8,
+  "update-linux-x86_64.json": 9,
+  "update-macos-arm64.json": 16,
+  "update-macos-x86_64.json": 10,
+  "update-windows-arm64.json": 8,
+  "update-windows-x64.json": 13
  },
  "note": "downloads = installers and packages downloaded from the downloads page (not installs from the dnf/apt repositories); update_checks = times an installed copy checked for updates",
  "history": [
@@ -248,6 +249,11 @@
    "date": "2026-12-30",
    "downloads": 120,
    "update_checks": 70
+  },
+  {
+   "date": "2026-12-31",
+   "downloads": 135,
+   "update_checks": 80
   }
  ]
 }

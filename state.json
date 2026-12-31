@@ -1,49 +1,49 @@
 {
  "assets": {
   "MJSCalc-Setup-arm64.exe": {
-   "count": 0,
+   "count": 2,
    "id": 912242565,
    "uploaded": "2026-12-20T19:37:04Z",
    "version": "3.19.4"
   },
   "MJSCalc-Setup-x64.exe": {
-   "count": 0,
+   "count": 2,
    "id": 912250417,
    "uploaded": "2026-12-20T19:39:01Z",
    "version": "3.19.4"
   },
   "MJSCalc-linux-aarch64.tar.gz": {
-   "count": 0,
+   "count": 1,
    "id": 912247858,
    "uploaded": "2026-12-20T19:38:24Z",
    "version": "3.19.4"
   },
   "MJSCalc-linux-x86_64.tar.gz": {
-   "count": 0,
+   "count": 1,
    "id": 912259935,
    "uploaded": "2026-12-20T19:41:37Z",
    "version": "3.19.4"
   },
   "MJSCalc-macOS-arm64.dmg": {
-   "count": 0,
+   "count": 1,
    "id": 912210857,
    "uploaded": "2026-12-20T19:28:45Z",
    "version": "3.19.4"
   },
   "MJSCalc-macOS-x86_64.dmg": {
-   "count": 0,
+   "count": 1,
    "id": 912246364,
    "uploaded": "2026-12-20T19:37:57Z",
    "version": "3.19.4"
   },
   "MJSCalc-windows-arm64-portable.zip": {
-   "count": 0,
+   "count": 1,
    "id": 912242559,
    "uploaded": "2026-12-20T19:37:07Z",
    "version": "3.19.4"
   },
   "MJSCalc-windows-x64-portable.zip": {
-   "count": 0,
+   "count": 2,
    "id": 912250414,
    "uploaded": "2026-12-20T19:39:00Z",
    "version": "3.19.4"
@@ -97,25 +97,25 @@
    "version": "3.18.5"
   },
   "mjscalc.el10.aarch64.rpm": {
-   "count": 0,
+   "count": 1,
    "id": 912247853,
    "uploaded": "2026-12-20T19:38:21Z",
    "version": "3.19.4"
   },
   "mjscalc.el10.x86_64.rpm": {
-   "count": 0,
+   "count": 1,
    "id": 912259931,
    "uploaded": "2026-12-20T19:41:35Z",
    "version": "3.19.4"
   },
   "mjscalc.ubuntu.amd64.deb": {
-   "count": 0,
+   "count": 1,
    "id": 912277554,
    "uploaded": "2026-12-20T19:46:40Z",
    "version": "3.19.4"
   },
   "mjscalc.ubuntu.arm64.deb": {
-   "count": 0,
+   "count": 1,
    "id": 912258412,
    "uploaded": "2026-12-20T19:41:17Z",
    "version": "3.19.4"
@@ -145,49 +145,49 @@
    "version": "3.18.5"
   },
   "update-linux-aarch64-deb.json": {
-   "count": 1,
+   "count": 2,
    "id": 912259525,
    "uploaded": "2026-12-20T19:41:19Z",
    "version": "3.19.4"
   },
   "update-linux-aarch64.json": {
-   "count": 1,
+   "count": 2,
    "id": 912249003,
    "uploaded": "2026-12-20T19:38:27Z",
    "version": "3.19.4"
   },
   "update-linux-x86_64-deb.json": {
-   "count": 1,
+   "count": 2,
    "id": 912278317,
    "uploaded": "2026-12-20T19:46:43Z",
    "version": "3.19.4"
   },
   "update-linux-x86_64.json": {
-   "count": 1,
+   "count": 2,
    "id": 912261225,
    "uploaded": "2026-12-20T19:41:40Z",
    "version": "3.19.4"
   },
   "update-macos-arm64.json": {
-   "count": 1,
+   "count": 2,
    "id": 912211436,
    "uploaded": "2026-12-20T19:28:48Z",
    "version": "3.19.4"
   },
   "update-macos-x86_64.json": {
-   "count": 1,
+   "count": 2,
    "id": 912247409,
    "uploaded": "2026-12-20T19:38:01Z",
    "version": "3.19.4"
   },
   "update-windows-arm64.json": {
-   "count": 1,
+   "count": 2,
    "id": 912244256,
    "uploaded": "2026-12-20T19:37:10Z",
    "version": "3.19.4"
   },
   "update-windows-x64.json": {
-   "count": 1,
+   "count": 4,
    "id": 912251366,
    "uploaded": "2026-12-20T19:39:05Z",
    "version": "3.19.4"
@@ -450,6 +450,11 @@
    "date": "2026-12-30",
    "downloads": 120,
    "update_checks": 70
+  },
+  {
+   "date": "2026-12-31",
+   "downloads": 135,
+   "update_checks": 80
   }
  ],
  "retired": {
@@ -619,5 +624,5 @@
   }
  },
  "since": "2026-11-22",
- "updated": "2026-12-30T01:54:42+00:00"
+ "updated": "2026-12-31T06:43:36+00:00"
 }
